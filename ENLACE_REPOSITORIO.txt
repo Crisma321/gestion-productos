@@ -2,5 +2,5 @@ Aprendiz: Cristopher Matheo Tamayo Muñoz
 Ficha: 3336081
 Evidencia: GA7-220501096-AA2-EV01
 
-Enlace del repositorio (completar con la URL de GitHub despues de subir el proyecto):
-https://github.com/<su-usuario>/gestion-productos
+Enlace del repositorio:
+https://github.com/Crisma321/gestion-productos
